@@ -1,0 +1,6 @@
+- [notomo/waitevent.nvim](https://github.com/notomo/waitevent.nvim)
+  - This plugin provides the way to avoid nested nvim.
+  - Prevents nesting by `git commit`, `nvim`, etc. in ugaterm.
+  - Related Plugins
+    - [lambdalisue/guise.vim](https://github.com/lambdalisue/guise.vim)
+    - [willothy/flatter.nvim](https://github.com/willothy/flatten.nvim)
